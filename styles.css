@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+* {
+    margin: 0;
+    font-family: "Roboto";
+}
+
+.main-layout {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+
+    
+
+}
+
+.sidebar-left {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+    background-color: rgb(131, 118, 247);
+    font-size: 1.5rem;
+    height: 100vh;
+    color: white;
+}
+
+.sidebar-left > :nth-child(7), .sidebar-left > :nth-child(1){
+    margin-bottom: 100px;
+}
+
+.sidebar-icons {
+    height: 40px;
+}
+
+.icon {
+    justify-self: center;
+    align-self:center;
+}
+
+#title {
+    font-size: 2rem;
+    font-weight: bold;
+    
+}
+
+.title-icon {
+    height: 50px;
+}
+
+.section {
+    display:grid;
+    grid-template-columns: 1fr 4fr;
+    gap:20px
+    
+}
+
+.section-text {
+    align-self:center;
+}
+
+
