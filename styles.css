@@ -9,10 +9,12 @@
 .main-layout {
     display: grid;
     grid-template-columns: 300px 1fr;
-
+    min-height: 100vh;
     
 
 }
+
+/* sidebar */
 
 .sidebar-left {
     display: flex;
@@ -21,7 +23,7 @@
     padding: 20px;
     background-color: rgb(131, 118, 247);
     font-size: 1.5rem;
-    height: 100vh;
+    
     color: white;
 }
 
@@ -60,3 +62,259 @@
 }
 
 
+/* main content */
+
+
+.main-content-wrapper {
+    display: grid;
+    grid-template-rows: auto 1fr;
+
+}
+
+.top-bar {
+    display: flex;
+    flex-direction: column;
+    gap:20px;
+    padding-bottom: 10px;
+    box-shadow: 0 4px 8px -2px rgba(0, 0, 0, 0.3); /* <--- HINZUFÜGEN */
+    z-index: 10; /* <--- HINZUFÜGEN (Stellt sicher, dass der Schatten über dem Inhalt liegt) */
+}
+
+.top-bar-upper {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 10px;
+}
+
+.searchbar-wrapper {
+    display: flex;
+    width: 500px;
+    gap: 10px;
+    flex-grow: 1;
+    align-items: center;
+    padding-left: 40px;
+
+}
+.searchbar {
+    width: max(50%,200px);
+}
+
+.searchbar input{
+    flex-grow: 1;
+    width:100%;
+    padding: 8px 0px;
+    border: none;
+    background-color: gray;
+    border-radius: 25px;
+    
+}
+
+
+
+.user-centre {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding-right: 50px;
+}
+
+.user-settings {
+    overflow: hidden;
+    
+}
+
+.user-settings img {
+    height: 60px;
+    width:60px;
+    border-radius: 50%;    
+
+}
+
+
+/* lower bar */
+
+.top-bar-lower {
+    display: flex;
+    justify-content: space-between;
+}
+
+.user-greeting-wrapper {
+    display: flex;
+    gap: 20px;
+    padding-left: 40px;
+}
+
+.user-greeting {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    justify-content: center;
+
+    
+}
+
+.user-greeting-upper {
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+.user-greeting-lower {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.profile img {
+    border-radius: 50%;
+    height: 100px;
+    width: 100px;
+}
+
+.functions-buttons{
+    display: flex;
+    gap:15px;
+    align-items: center;
+    padding-right: 50px;
+}
+
+.functions-buttons button{
+    height: 40px;
+    width: 100px;
+    border-radius: 80px;
+    background-color: rgb(110, 110, 231);
+    color: white;
+    font-size: 1.2rem;
+    font-weight: bold;
+    border: none;
+}
+
+
+
+/* main content below LEFT */
+
+
+.main-content {
+    background-color: rgba(162, 158, 182, 0.678);
+    display: flex;
+    padding: 30px;
+    gap: 20px;
+}
+
+.main-content-left {
+    display: flex;
+    flex-direction: column;
+}
+
+.content-header {
+    font-size: 1.4rem;
+    font-weight: bold;
+    padding-bottom: 10px;
+}
+
+.project-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap:30px;
+}
+
+.project {
+    display: flex;
+    height: 200px;
+    width: 400px;
+    border-radius: 10px; /* <--- HINZUFÜGEN (Passt zu den Kind-Elementen) */
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.3); /* <--- HINZUFÜGEN */
+    overflow: hidden; 
+    
+}
+
+.yellow-bar {
+    height: 100%;
+    width: 10px;
+    background-color: yellow;
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+}
+
+.project-content {
+    width: 390px;
+    background-color: white;
+    border-bottom-right-radius: 10px;
+    border-top-right-radius: 10px;
+    padding: 20px;
+}
+
+.project-header {
+    font-size: 1.2rem;
+    font-weight: bold;
+    padding-bottom: 5px;
+}
+
+.project-buttons {
+    display: flex;
+    justify-content: right;
+    gap:20px;
+    padding-top: 20px;
+    padding-right: 30px;
+}
+
+.project-buttons svg{
+    height: 30px;
+}
+
+/* main content below RIGHT */
+
+.main-content-right {
+    display: flex;
+    flex-direction: column;
+    gap:30px;
+}
+
+.announcement {
+    padding: 30px;
+    background-color: white;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.3); 
+}
+
+.announcement-header {
+    font-size: 1rem;
+    font-weight: bold;
+    
+}
+
+.announcement-text {
+    font-size: 0.7rem;
+}
+
+
+
+
+.trending {
+    display: flex;
+    flex-direction: column;
+    gap:10px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.3); 
+}
+
+.trending-wrapper {
+    
+    border-radius: 20px;
+    
+}
+
+.trending-user {
+    display: flex;
+    gap:20px;
+    align-items: center;
+}
+
+.trending-profile img{
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+}
